@@ -1,0 +1,228 @@
+.product-detail {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 1.4rem;
+  align-items: start;
+}
+
+.product-detail__back {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: var(--color-muted);
+  font-weight: 600;
+}
+
+.product-detail__gallery {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid var(--color-line);
+  background: var(--color-surface);
+}
+
+.product-detail__main-image {
+  width: 100%;
+  height: min(80vh, 900px);
+  object-fit: cover;
+  display: block;
+}
+
+.product-detail__nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid var(--color-line);
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--color-accent);
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.product-detail__nav--left {
+  left: 0.9rem;
+}
+
+.product-detail__nav--right {
+  right: 0.9rem;
+}
+
+.product-detail__content {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.product-detail__chip {
+  display: inline-block;
+  width: fit-content;
+  background: #b9dbcf;
+  color: #285443;
+  border-radius: 999px;
+  padding: 0.38rem 0.8rem;
+  font-weight: 700;
+}
+
+.product-detail__colors {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.colors-label {
+  font-weight: 600;
+  color: var(--color-accent);
+  font-size: 0.95rem;
+}
+
+.colors-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.color-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #f5e6eb, #faf2f5);
+  color: #8b3250;
+  border: 1.5px solid #d4c5cc;
+  padding: 0.4rem 0.9rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.color-badge:hover {
+  background: linear-gradient(135deg, #ead4e3, #f5e6eb);
+  border-color: #8b3250;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(139, 50, 80, 0.15);
+}
+
+.product-detail__title {
+  margin-bottom: 0.1rem;
+}
+
+.product-detail__price {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 3rem;
+  color: var(--color-accent);
+}
+
+.product-detail__desc {
+  color: var(--color-muted);
+  font-size: 1.05rem;
+}
+
+.product-detail__cta {
+  margin-top: 0.35rem;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 58px;
+  border-radius: 16px;
+  background: var(--color-accent);
+  color: var(--color-surface);
+  padding: 0.7rem 1.2rem;
+  font-size: 1.7rem;
+  font-family: var(--font-display);
+}
+
+.product-detail__note {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.product-detail__divider {
+  height: 1px;
+  background: var(--color-line);
+  margin: 0.4rem 0;
+}
+
+.product-detail__highlights {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.8rem;
+}
+
+.product-detail__highlights li {
+  display: grid;
+  gap: 0.1rem;
+}
+
+.product-detail__highlights strong {
+  color: var(--color-accent-hover);
+  font-size: 1.05rem;
+}
+
+.product-detail__highlights span {
+  color: var(--color-muted);
+}
+
+@media (max-width: 850px) {
+  .product-detail {
+    grid-template-columns: 1fr;
+  }
+
+  .product-detail__main-image {
+    height: 460px;
+  }
+
+  .product-detail__price {
+    font-size: 2.3rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .product-detail {
+    gap: 1.2rem;
+  }
+
+  .product-detail__gallery {
+    border-radius: 16px;
+  }
+
+  .product-detail__main-image {
+    height: auto;
+    max-height: 400px;
+    aspect-ratio: 4 / 5;
+  }
+
+  .product-detail__price {
+    font-size: 2rem;
+  }
+
+  .product-detail__cta {
+    font-size: 1.25rem;
+    min-height: 50px;
+    padding: 0.75rem 1rem;
+  }
+
+  .product-detail__desc {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  .product-detail__nav {
+    width: 38px;
+    height: 38px;
+    font-size: 1.6rem;
+  }
+
+  .product-detail__chip {
+    font-size: 0.85rem;
+    padding: 0.25rem 0.6rem;
+  }
+
+  .product-detail__highlights strong {
+    font-size: 0.95rem;
+  }
+
+  .product-detail__highlights span {
+    font-size: 0.9rem;
+  }
+}
